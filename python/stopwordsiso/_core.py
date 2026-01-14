@@ -1,11 +1,11 @@
 import json
 from typing import Iterable, Set, Union
 
-import pkg_resources
+import os
 
 name = "stopwordsiso"
 
-STOPWORDS_FILE = pkg_resources.resource_filename(name, "stopwords-iso.json")
+STOPWORDS_FILE = os.path.join(os.path.dirname(__file__), "stopwords-iso.json")
 
 # All language code is ISO 639-1
 _STOPWORDS_ALL = {}
